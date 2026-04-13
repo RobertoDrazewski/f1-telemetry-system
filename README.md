@@ -45,7 +45,7 @@ Resource Management: Tracking of Fuel levels, ERS (Energy Recovery System), and 
 Clone the repository:
 
 Bash
-git clone https://github.com/your-username/f1-telemetry-dashboard.git
+git clone https://github.com/RobertoDrazewski/f1-telemetry-system.git
 Start the Simulation Engine (Python):
 
 Bash
