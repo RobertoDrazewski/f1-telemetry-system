@@ -1,0 +1,233 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=JetBrains+Mono:wght@700&display=swap');
+
+:root {
+  --blue: #00d2ff;
+  --green: #00e676;
+  --red: #ff3b3b;
+  --yellow: #fbc02d;
+  --panel-bg: rgba(20, 25, 32, 0.98);
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: 100vw;
+  background-color: #d1d9e2;
+  font-family: 'Inter', sans-serif;
+  overflow: hidden;
+}
+
+.f1-pro-dashboard {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  padding: 15px;
+  box-sizing: border-box;
+  gap: 15px;
+}
+
+/* 1. TOP GAUGES (Altura fija) */
+.top-gauges {
+  height: 160px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.g-card {
+  background: var(--panel-bg);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  border-bottom: 3px solid var(--blue);
+}
+
+.g-card small {
+  font-family: 'Chakra Petch';
+  font-size: 0.7rem;
+  color: #888;
+  margin-bottom: 5px;
+}
+
+.g-val {
+  font-family: 'JetBrains Mono';
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.g-val span {
+  font-size: 0.9rem;
+  margin-left: 5px;
+  color: #555;
+}
+
+.temp-bar {
+  width: 100px;
+  height: 6px;
+  background: #111;
+  border-radius: 3px;
+  overflow: hidden;
+  margin: 10px 0;
+}
+
+.temp-bar .fill {
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+/* 2. CENTER LAYOUT (Con el margen superior solicitado) */
+.center-layout {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 220px 1fr 220px;
+  gap: 15px;
+  min-height: 0;
+  margin-top: 10px; /* Margen superior para separar de los medidores */
+}
+
+.panel-side {
+  background: var(--panel-bg);
+  border-radius: 12px;
+  padding: 20px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.panel-side h3 {
+  font-family: 'Chakra Petch';
+  font-size: 0.8rem;
+  color: var(--blue);
+  margin-top: 0;
+  margin-bottom: 20px;
+  border-left: 3px solid var(--blue);
+  padding-left: 10px;
+}
+
+/* 3. RADAR / MAPA */
+.radar-view {
+  background: #05080c;
+  border-radius: 12px;
+  border: 2px solid #2a2f3a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+svg {
+  height: 92%;
+  width: 92%;
+}
+
+.t-neon-glow {
+  fill: none;
+  stroke: var(--blue);
+  stroke-width: 12;
+  opacity: 0.1;
+  filter: blur(8px);
+}
+
+.t-neon-line {
+  fill: none;
+  stroke: var(--blue);
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.7;
+}
+
+/* ETIQUETAS DE LA PISTA */
+.track-labels text {
+  font-family: 'Chakra Petch', sans-serif;
+  font-size: 8px; /* Tamaño aumentado */
+  fill: rgba(255, 255, 255, 0.4); /* Mayor visibilidad */
+  text-transform: uppercase;
+  pointer-events: none;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+.track-labels .start-finish {
+  fill: var(--yellow);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.car-f1 {
+  transition: transform 0.05s linear;
+}
+
+/* BARS & STATS */
+.item {
+  font-size: 0.7rem;
+  margin-bottom: 15px;
+  color: #aaa;
+  font-weight: bold;
+}
+
+.b {
+  height: 6px;
+  background: #111;
+  border-radius: 3px;
+  overflow: hidden;
+  margin-top: 5px;
+}
+
+.f {
+  height: 100%;
+  transition: width 0.3s ease;
+}
+
+.blue { background: var(--blue); }
+.yellow { background: var(--yellow); }
+.green { background: var(--green); }
+.red { background: var(--red); }
+
+.gear-box span {
+  font-size: 3.5rem;
+  color: white;
+  display: block;
+  text-align: center;
+  font-family: 'Chakra Petch';
+  text-shadow: 0 0 10px var(--blue);
+}
+
+.time {
+  font-size: 2.2rem;
+  color: var(--yellow);
+  font-family: 'Chakra Petch';
+  text-align: center;
+  margin-top: auto;
+}
+
+/* 4. FOOTER */
+.footer-chart {
+  height: 90px;
+  background: var(--panel-bg);
+  border-radius: 12px;
+  padding: 5px 15px;
+  box-sizing: border-box;
+}
+
+.chart-wrapper {
+  height: 100%;
+  width: 100%;
+}
+
+.loading {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #05080c;
+  color: var(--blue);
+  font-family: 'Chakra Petch';
+  font-size: 1.5rem;
+  letter-spacing: 4px;
+}

@@ -1,0 +1,42 @@
+{
+  "track_name": "Monaco Grand Prix",
+  "location": "Monte Carlo",
+  "length_km": 3.337,
+  "total_laps": 78,
+  "center_coords": {
+    "lat": 43.7345,
+    "lon": 7.4215
+  },
+  "sectors": [
+    {
+      "id": 1,
+      "name": "Sainte-Dévote to Beau Rivage",
+      "start_node": 0,
+      "color": "#e10600"
+    },
+    {
+      "id": 2,
+      "name": "Massenet to Portier",
+      "start_node": 35,
+      "color": "#ffffff"
+    },
+    {
+      "id": 3,
+      "name": "Tunnel to Rascasse",
+      "start_node": 70,
+      "color": "#00ff0d"
+    }
+  ],
+  "drs_zones": [
+    {
+      "id": 1,
+      "detection": {"lat": 43.7340, "lon": 7.4200},
+      "activation": {"lat": 43.7345, "lon": 7.4210}
+    }
+  ],
+  "pit_lane": {
+    "entry": {"lat": 43.7330, "lon": 7.4205},
+    "exit": {"lat": 43.7360, "lon": 7.4230},
+    "speed_limit": 60
+  }
+}

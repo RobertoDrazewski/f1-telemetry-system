@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <meta name="theme-color" content="#05070a" />
+    <meta
+      name="description"
+      content="F1 Professional Telemetry System - Real-time Monaco GP Analysis"
+    />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&family=Inter:wght@400;700&family=JetBrains+Mono:wght@500;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+
+    <title>F1 PRO | TELEMETRY DASHBOARD</title>
+
+    <style>
+      /* Estilos críticos para evitar el parpadeo blanco al cargar */
+      body {
+        margin: 0;
+        background-color: #d1d9e2; /* Color base gris azulado */
+        overflow: hidden; /* Evita scrolls accidentales en el dashboard */
+        height: 100vh;
+        width: 100vw;
+      }
+
+      #root {
+        height: 100%;
+        width: 100%;
+      }
+
+      /* Animación suave para la entrada del dashboard */
+      @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      
+      .f1-pro-dashboard {
+        animation: fadeIn 0.8s ease-in-out;
+      }
+    </style>
+  </head>
+  <body>
+    <noscript>Se requiere JavaScript para procesar el flujo de datos de la ECU.</noscript>
+    
+    <div id="root"></div>
+
+    </body>
+</html>
